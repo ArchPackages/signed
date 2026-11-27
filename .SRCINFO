@@ -1,7 +1,7 @@
 pkgbase = signed
 	pkgdesc = Sign PDFs and fill them in with text and dates
 	pkgver = 0.3.2
-	pkgrel = 1
+	pkgrel = 5
 	url = https://github.com/MPavleski/signed
 	install = signed.install
 	arch = x86_64

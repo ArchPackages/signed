@@ -3,7 +3,7 @@
 Packaging for [Signed](https://github.com/MPavleski/signed) 0.3.2, a desktop
 application for signing PDFs and filling them in with text and dates.
 
-Current version: **0.3.2**
+Current version: **0.3.2-5**
 
 ## Fork provenance
 
@@ -24,7 +24,9 @@ published through the [ArchPackages pacman repository](https://archpackages.gith
 - The source is pinned to a full commit, because the fork does not publish
   release tags. It currently points at `5955b5f`, the same commit as upstream
   main and one commit after the `v0.3.2` tag (translation updates).
-- Starts its own `pkgrel` history at 1; Omarchy's recipe was at `pkgrel=4`.
+- Starts at `pkgrel=5`, continuing from Omarchy's `0.3.2-4`. A higher
+  `pkgrel` makes systems that enable both repositories upgrade to this build
+  of the fork instead of keeping Omarchy's package.
 
 ## Notes
 
