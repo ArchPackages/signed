@@ -1,7 +1,7 @@
 pkgbase = signed
 	pkgdesc = Sign PDFs and fill them in with text and dates
-	pkgver = 0.3.2
-	pkgrel = 5
+	pkgver = 0.4.0
+	pkgrel = 1
 	url = https://github.com/MPavleski/signed
 	install = signed.install
 	arch = x86_64
@@ -22,7 +22,7 @@ pkgbase = signed
 	depends = qt6-wayland
 	depends = xdg-desktop-portal
 	options = !debug
-	source = signed-5955b5f7b9d9a7720e5188d7d9ce5d7edcbe5997.tar.gz::https://github.com/MPavleski/signed/archive/5955b5f7b9d9a7720e5188d7d9ce5d7edcbe5997.tar.gz
-	sha256sums = cb17f310468a5fdfb8b7bf8a1a06c8a40b18720faff092a891004b56126179ff
+	source = signed-7a0c69061f0c9719c15168f53718cbe99914c819.tar.gz::https://github.com/MPavleski/signed/archive/7a0c69061f0c9719c15168f53718cbe99914c819.tar.gz
+	sha256sums = 2ae809bee128c38f8d34f7a30dad0bcf5261fb1f0ced143d29f3552500934f8b
 
 pkgname = signed

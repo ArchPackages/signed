@@ -6,8 +6,8 @@
 # release tags, so the source is pinned to a commit.
 
 pkgname=signed
-pkgver=0.3.2
-pkgrel=5
+pkgver=0.4.0
+pkgrel=1
 pkgdesc='Sign PDFs and fill them in with text and dates'
 arch=('x86_64' 'aarch64')
 url='https://github.com/MPavleski/signed'
@@ -27,10 +27,10 @@ depends=(
 )
 makedepends=('cmake' 'gcc' 'make')
 checkdepends=('openssl' 'python')
-# MPavleski/signed main on 2026-11-27, one commit after v0.3.2 (translations).
-_commit='5955b5f7b9d9a7720e5188d7d9ce5d7edcbe5997'
+# MPavleski/signed main on 2026-11-27, release 0.4.0.
+_commit='7a0c69061f0c9719c15168f53718cbe99914c819'
 source=("$pkgname-$_commit.tar.gz::$url/archive/$_commit.tar.gz")
-sha256sums=('cb17f310468a5fdfb8b7bf8a1a06c8a40b18720faff092a891004b56126179ff')
+sha256sums=('2ae809bee128c38f8d34f7a30dad0bcf5261fb1f0ced143d29f3552500934f8b')
 
 build() {
   cd "$srcdir/$pkgname-$_commit"
