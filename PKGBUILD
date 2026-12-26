@@ -7,7 +7,7 @@
 
 pkgname=signed
 pkgver=0.4.0
-pkgrel=1
+pkgrel=2
 pkgdesc='Sign PDFs and fill them in with text and dates'
 arch=('x86_64' 'aarch64')
 url='https://github.com/MPavleski/signed'

@@ -3,7 +3,7 @@
 Packaging for [Signed](https://github.com/MPavleski/signed) 0.4.0, a desktop
 application for signing PDFs and filling them in with text and dates.
 
-Current version: **0.4.0-1**
+Current version: **0.4.0-2**
 
 ## Fork provenance
 
@@ -23,8 +23,9 @@ published through the [ArchPackages pacman repository](https://archpackages.gith
   <https://github.com/omacom/signed>.
 - The source is pinned to a full commit, because the fork does not publish
   release tags. It currently points at `7a0c690`, the fork's 0.4.0 release.
-- Uses `pkgrel=1`: 0.4.0 is a new upstream version and supersedes Omarchy's
-  0.3.2-4 for systems that enable both repositories.
+- Uses `pkgrel=2`: rebuilt against poppler-qt6 26.12.0-1 and qpdf 12.4.3-1,
+  following Omarchy's `0.3.2-8` rebuild against the same libraries. 0.4.0
+  still supersedes Omarchy's 0.3.2 for systems that enable both repositories.
 
 ## Notes
 
